@@ -3,6 +3,21 @@
     <channel>
         <title>Skjal</title>
         <item>
+            <title>1.7.1</title>
+            <pubDate>Mon, 28 Dec 2026 20:34:47 +0100</pubDate>
+            <sparkle:version>328</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.7.1/Skjal-1.7.1.zip" length="19122919" type="application/octet-stream" sparkle:edSignature="9yfoX0kbNQBikwnJFFnCDgC18xiXb5nbiKFlJ3Sz54KPBU3rP9ne6g3CPgZrud8dy7ljR5RiUkG9mEoBUjzZBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.7.1/Skjal328-325.delta" sparkle:deltaFrom="325" length="30290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jNlMzmPitFLvOymhRr3DfHcj3/ZygK14qttKdA8xwOH21F9eJBU7g5XVJkFesBflfcSJK1XNIra9oF7HzntIAA=="/>
+                <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.7.1/Skjal328-320.delta" sparkle:deltaFrom="320" length="2066502" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="G6dDOExf6DICRfczQlHNCVWi6NPpwKyRFuza7oHDrkdp0GLJO0UIftSVRxYyuGgYzE4lYRrKfR4d0HMRjt66DA=="/>
+                <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.7.1/Skjal328-314.delta" sparkle:deltaFrom="314" length="2283206" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PvM5FS2Zy74AgxjRixfft0BP+rHfIMV//6kJA5dhY4fejY+I4E34/nKb6AM00snNU7JtTeXsNUrXLLYrIV1oCQ=="/>
+                <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.7.1/Skjal328-303.delta" sparkle:deltaFrom="303" length="2464242" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8lfqMR8rYEeFi8QJh3SCvMbKFvuLhT5IbKZg/I+RTTkSp9uRIJR4JJOsKM4xHLYxC7knrHksQUi+Y6tL3Ru0BA=="/>
+                <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.7.1/Skjal328-292.delta" sparkle:deltaFrom="292" length="2887594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5Oj7O2F7+67t+En3KOOqw+gVMZ4gOjKeV3jykQc8CM22tKxY5k1YiwBE3Lsd/7lzQMgCtwZhC4xhdcnETWUKAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.7.0</title>
             <pubDate>Tue, 22 Dec 2026 18:08:03 +0100</pubDate>
             <sparkle:version>325</sparkle:version>
@@ -27,18 +42,6 @@
                 <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.6.0/Skjal320-314.delta" sparkle:deltaFrom="314" length="1969542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yYyMxCY79adFe5KykRGHahZ8JKo4pYJ2fJiZ6IXFFpDtXV1/Sh4+XccHs1beZcwWHyDLJNXzsUeryqFtbA6jBw=="/>
                 <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.6.0/Skjal320-303.delta" sparkle:deltaFrom="303" length="2193402" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WCpVYUXl2m1qNwrIvqfVJB2/S9kjS3HkwGFEcyt8KOKnuMBfimWbHAWw7jTafe5xAyECI1z08YLMx3hwAKr3BA=="/>
                 <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.6.0/Skjal320-292.delta" sparkle:deltaFrom="292" length="2755210" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p77CS6RIG1kA++RYMiqoDBW6Ta41FE0CGypIPJgHT1s5uUSVSD7lLZQgO2I65yRspseF+Z5nyMG5+01bQjaOAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Tue, 17 Nov 2026 10:11:18 +0100</pubDate>
-            <sparkle:version>314</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.5.1/Skjal-1.5.1.zip" length="18894152" type="application/octet-stream" sparkle:edSignature="c5A7J8mGtwTez8g3ENF7q7Vy72pyUzCnt0sb6WYKU/LDz5n7K2xzD3Gros3i8g1ofTuR/RsnIkZsArqT5H6rBg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.5.1/Skjal314-303.delta" sparkle:deltaFrom="303" length="1916194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="smdNk/P5oHWEPO0cHx0SS0XyO7PsCvykILJnVJ8iKaiE2E/+OHqjiY/WrmGkUJe3RrCxyWCo1048qBriQZ5EDA=="/>
-                <enclosure url="https://github.com/saerdna24/Skjal-releases/releases/download/v1.5.1/Skjal314-292.delta" sparkle:deltaFrom="292" length="2588134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fgTckMWN3BxqfBV2+b0VfJYkHEQ2ugh9hgILAvubRugbzKUuHHnGxspOhNDVso2WdQenT7W28wQKV1EihCmtAw=="/>
             </sparkle:deltas>
         </item>
     </channel>
